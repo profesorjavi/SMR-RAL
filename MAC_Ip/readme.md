@@ -315,67 +315,9 @@ Por tanto, `192.168.1.128` es la dirección de red y `130` es un host dentro de 
 
 ## 4. Subnetting
 
-### ¿Para qué sirve?
+![Subnetting](./subnetting/readme.md)
 
-**Cortar una red grande en trocitos** (subredes). Así conseguimos:
 
-- Separar departamentos o aulas.
-- Menos tráfico de broadcast (la red va más fluida).
-- Más seguridad (cada trozo con sus reglas).
-- Aprovechar mejor las direcciones.
-
-### Las dos fórmulas que necesitas
-
-> **Hosts útiles por subred = 2<sup>h</sup> − 2**
-> (*h* = bits de host, es decir, los **ceros** de la máscara)
-
-> **Número de subredes = 2<sup>n</sup>**
-> (*n* = bits que le "robamos" a la parte de host)
-
-❓ **¿Por qué restamos 2?** Porque en cada subred hay dos direcciones que **no se pueden asignar a equipos**:
-
-- La **primera**: dirección de **red**.
-- La **última**: dirección de **broadcast**.
-
-### Chuleta de máscaras
-
-| Prefijo | Máscara | Bits de host | Hosts útiles | Salto |
-|---|---|---|---|---|
-| /24 | 255.255.255.0 | 8 | 254 | 256 |
-| /25 | 255.255.255.128 | 7 | 126 | 128 |
-| /26 | 255.255.255.192 | 6 | 62 | 64 |
-| /27 | 255.255.255.224 | 5 | 30 | 32 |
-| /28 | 255.255.255.240 | 4 | 14 | 16 |
-| /29 | 255.255.255.248 | 3 | 6 | 8 |
-| /30 | 255.255.255.252 | 2 | 2 | 4 |
-
-🪄 **Truco del salto:** `salto = 256 − último octeto de la máscara`. Ejemplo: 256 − 192 = **64**.
-
-### Ejemplo paso a paso
-
-**Enunciado:** tenemos la red `192.168.1.0/24` y queremos **4 subredes** (una por aula).
-
-1. **¿Cuántos bits pedimos?** 4 subredes = 2² → pedimos **2 bits**.
-2. **Nueva máscara:** /24 + 2 = **/26** → `255.255.255.192`.
-3. **Salto:** 256 − 192 = **64**.
-4. **Hosts por subred:** 2⁶ − 2 = **62**.
-
-**Resultado:**
-
-| Subred | Primer host | Último host | Broadcast |
-|---|---|---|---|
-| 192.168.1.0/26 | 192.168.1.1 | 192.168.1.62 | 192.168.1.63 |
-| 192.168.1.64/26 | 192.168.1.65 | 192.168.1.126 | 192.168.1.127 |
-| 192.168.1.128/26 | 192.168.1.129 | 192.168.1.190 | 192.168.1.191 |
-| 192.168.1.192/26 | 192.168.1.193 | 192.168.1.254 | 192.168.1.255 |
-
-Fíjate: cada subred empieza donde acaba la anterior, de **64 en 64**. 🎯
-
-### ¿A qué subred pertenece una IP?
-
-Busca el **múltiplo del salto** más grande que no se pase de tu número.
-
-*Ejemplo:* `192.168.1.130/26` → salto 64 → múltiplos: 0, 64, **128**, 192 → pertenece a la subred **192.168.1.128/26**.
 
 ---
 
