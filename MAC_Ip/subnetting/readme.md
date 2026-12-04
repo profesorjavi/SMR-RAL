@@ -417,3 +417,10 @@ Libres: desde .116 hasta .255.
 - Cada subred empieza **justo después** de que acabe la anterior.
 
 ---
+
+
+
+### Ejemplo desarrollado
+
+![Ejemplo](./ejemplo.md)
+
