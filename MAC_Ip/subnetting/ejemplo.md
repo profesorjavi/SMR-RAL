@@ -150,16 +150,6 @@ La siguiente tabla muestra las 256 direcciones IP, agrupadas en las cuatro subre
 
 Puedes seleccionar una subred para consultar sus direcciones y comprobar cuáles son la dirección de red, los hosts y el broadcast.
 
-**Selecciona una subred**
-
-Subred 1
-
-Subred 2
-
-Subred 3
-
-Subred 4
-
 ## **192.168.1.0/26**
 
 | Dirección de red | **192.168.1.0**  |
@@ -228,9 +218,6 @@ Subred 4
 | 192.168.1.62     | Host             |
 | Broadcast        | **192.168.1.63** |
 
-Te lo dejo en formato Markdown, organizado en tablas por subred `/26`, listo para copiar en GitHub o en tus apuntes.
-
-He mantenido todas las direcciones IP y he separado la dirección de red, los hosts y el broadcast.
 
 ## **Subred 2: 192.168.1.64/26**
 
