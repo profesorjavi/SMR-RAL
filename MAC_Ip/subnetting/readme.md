@@ -107,11 +107,16 @@ Fíjate: **al subir 1 en el prefijo, el tamaño se reduce a la mitad.**
 
 El **salto** es el número de direcciones que tiene cada subred. Es la columna **"direcciones"** de la tabla de arriba.
 
-- /26 → salto **64**
-- /27 → salto **32**
-- /30 → salto **4**
-
 El salto nos dice **dónde empieza la siguiente subred**. Lo veremos en los ejemplos.
+
+**Fórmula para calcular el salto automáticamente:** si la red original tiene **H bits de host** y necesitas **S subredes**:
+
+1. Calcula los bits que se toman prestados: busca el menor número **n** para el que **2^n ≥ S**.
+2. Calcula los bits de host que quedan: **h = H − n**.
+3. El salto es **2^h direcciones**.
+
+**Ejemplo:** una red **/24** tiene H = 8 bits de host. Para 4 subredes, **2² = 4**, así que **n = 2**; quedan 6 bits de host y el salto es **2⁶ = 64 direcciones**.
+
 
 ---
 
