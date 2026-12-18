@@ -109,7 +109,7 @@ Los participantes ya han enchufado sus equipos. Localízalos.
 Toca repartir el pabellón en subredes iguales.
 
 **2.1** Divide `192.168.50.0/24` para 4 zonas.Indica prefijo, máscara, hosts por subred y direcciones de red de las zonas usadas. 
-Una empresa puede aplicar esta división a sus departamentos: administración usará, ventas, producción y servidores. Así, el router podrá aplicar reglas comunes de seguridad y políticas diferentes por departamento, como limitar el acceso a Internet de servidores o priorizar el tráfico de ventas.
+Una empresa puede aplicar esta división a sus departamentos: administración, ventas, producción y servidores. Así, el router podrá aplicar reglas comunes de seguridad para todos y/o políticas diferentes por departamento, como limitar el acceso a Internet.
 
 
 **2.2** Divide `192.168.60.0/24` para 6 zonas. Indica prefijo, máscara, hosts por subred y direcciones de red de las zonas usadas.
