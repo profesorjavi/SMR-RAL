@@ -81,7 +81,8 @@ Antes de tocar un cable, demuestra que dominas los bits.
 
 Los participantes ya han enchufado sus equipos. Localízalos.
 
-**1.1** Para el equipo `192.168.1.77/26`, calcula red, primer host, último host y broadcast.
+**1.1** El puesto del despacho ya está configurado con la IP `192.168.1.77/26`. Queremos añadir dos ordenadores a esta misma red. Calcula la dirección de red, el primer host, el último host y la dirección de broadcast. Después, propone una IP válida para cada nuevo ordenador (debe pertenecer al mismo rango de hosts y ser distinta de la IP de red, del broadcast y de `192.168.1.77`).
+
 
 **1.2** Para el equipo `192.168.10.200/27`, calcula red, primer host, último host y broadcast.
 
